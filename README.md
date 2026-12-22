@@ -9,7 +9,7 @@
 ⠀_ _
 ⠀　⠀  　⠀ Zii   ⋮  he/any　　 　  
 
-$\color{#c30010}{\text{autistic, adhd, teen}}$ 𐙚　 +　 ₊  ◞　
+$\color{#c30010}{\text{autistic, adhd, 14}}$ 𐙚　 +　 ₊  ◞　
 $\color{#800517}{\text{ 　˙　　˳　　⁺Roblox Grace hyperfix}}$　　  ![image alt](88488dee.gif) 
  
 
