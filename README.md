@@ -57,4 +57,4 @@ CHAOS, Greed, Psychiatrist
  
 
  
-README contributed with @Shellpilled
+README contributed with @PastelMayhem
